@@ -1,0 +1,21 @@
+QueueTwin Optimisation Summary
+================================
+
+Baseline average waiting time: 54.74 minutes
+Optimised average waiting time: 21.05 minutes
+Average waiting time improvement: 61.5%
+
+Baseline 90th percentile waiting time: 113.00 minutes
+Optimised 90th percentile waiting time: 54.00 minutes
+Vehicles waiting more than 30 minutes fell from 65.18% to 25.04%.
+Average overtime per day changed from 73.60 minutes to 54.50 minutes.
+
+Interpretation:
+The optimised schedule spreads appointment demand more evenly across the working day. This reduces queue pressure during the morning and afternoon peaks, so vehicles are less likely to wait for all inspection lanes to become available. The result is a lower average waiting time and a more stable service flow.
+
+Prototype limitations:
+- The dataset is synthetic and does not include real station records.
+- Human arrival behaviour is simplified into early, on-time, late, and no-show patterns.
+- Service duration is modelled with simple vehicle-type assumptions.
+- The optimiser is an explainable heuristic, not a production-grade scheduling engine.
+- Real deployment would require validation with historical appointment and event-log data.
